@@ -1,6 +1,6 @@
 name = "playwright-mcp-example"
 main = "src/index.ts"
-compatibility_date = "2025-03-10"
+compatibility_date = "2026-12-08"
 compatibility_flags = ["nodejs_compat"]
 
 [browser]
